@@ -86,8 +86,8 @@ permalink: /17th-national-conference/
     <h2 class="h3 mb-0">Conference Notice &amp; Rules</h2>
   </div>
   <div class="d-flex flex-wrap gap-2">
-    <a class="btn btn-primary" href="{{ '/assets/pdf/aiibscst-merge.pdf' | relative_url }}" target="_blank" rel="noopener">Open PDF</a>
-    <a class="btn btn-outline-primary" href="{{ '/assets/pdf/aiibscst-merge.pdf' | relative_url }}" download>Download PDF</a>
+    <a class="btn btn-primary" href="{{ '/pdf/aiibscst-merge.pdf' | relative_url }}" target="_blank" rel="noopener">Open PDF</a>
+    <a class="btn btn-outline-primary" href="{{ '/pdf/aiibscst-merge.pdf' | relative_url }}" download>Download PDF</a>
   </div>
 </div>
 
@@ -95,11 +95,11 @@ permalink: /17th-national-conference/
   <div class="card-body p-0">
     <iframe
       class="aiibscst-conference-pdf"
-      src="{{ '/assets/pdf/aiibscst-merge.pdf' | relative_url }}#view=FitH"
+      src="{{ '/pdf/aiibscst-merge.pdf' | relative_url }}#view=FitH"
       title="17th National Conference notice PDF"
       loading="lazy">
       <p class="p-4">Your browser cannot display the PDF.
-        <a href="{{ '/assets/pdf/aiibscst-merge.pdf' | relative_url }}">Open or download the notice PDF</a>.
+        <a href="{{ '/pdf/aiibscst-merge.pdf' | relative_url }}">Open or download the notice PDF</a>.
       </p>
     </iframe>
   </div>
