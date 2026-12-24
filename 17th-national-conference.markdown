@@ -1,5 +1,3 @@
-
-
 ---
 layout: default
 title: "17th National Conference & General Body Meeting"
