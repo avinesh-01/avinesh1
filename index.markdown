@@ -104,6 +104,93 @@ description: AIIBSCSTEWC is the national welfare council of Indian Bank SC/ST em
 </section>
 
 
+
+<!-- 17th National Conference Announcement Modal -->
+<div class="modal fade" id="conferenceNoticeModal"
+     tabindex="-1" aria-labelledby="conferenceNoticeTitle"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 shadow-lg rounded-4">
+
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title fw-bold" id="conferenceNoticeTitle">
+          Important Announcement
+        </h5>
+        <button type="button" class="btn-close btn-close-white"
+                data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body p-4 text-center">
+
+        <div class="mb-2 text-primary fw-bold">
+          ALL INDIA INDIAN BANK SC/ST EMPLOYEES WELFARE COUNCIL
+        </div>
+
+        <h3 class="fw-bold text-primary mb-2">
+          17th National Conference
+        </h3>
+
+        <p class="fw-semibold mb-3">
+          General Body Meeting & Election of New Central Executive Committee
+        </p>
+
+        <div class="bg-light rounded-3 p-3 mb-3">
+          <p class="mb-2">
+            <strong>📅 Date:</strong> 24 January 2027 (Sunday)
+          </p>
+          <p class="mb-2">
+            <strong>🕙 Time:</strong> 10:30 AM onwards
+          </p>
+          <p class="mb-0">
+            <strong>📍 Venue:</strong> Noida, Uttar Pradesh
+          </p>
+        </div>
+
+        <p class="text-secondary mb-3">
+          Dear Members, the 17th National Conference and
+          General Body Meeting of the Council will be held
+          on 24 January 2027 at Noida.
+          Members and Zonal Units are requested to read
+          the official notice and follow the guidelines.
+        </p>
+
+        <a href="https://aiibscstewc.com/17th-national-conference"
+           class="btn btn-primary btn-lg w-100 fw-semibold">
+          View Full Conference Notice →
+        </a>
+
+      </div>
+
+      <div class="modal-footer justify-content-center">
+        <button type="button" class="btn btn-outline-secondary"
+                data-bs-dismiss="modal">
+          Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Automatically show popup on homepage -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const modalElement = document.getElementById(
+    "conferenceNoticeModal"
+  );
+
+  if (modalElement &&
+      typeof bootstrap !== "undefined") {
+    const conferenceModal =
+      new bootstrap.Modal(modalElement);
+
+    conferenceModal.show();
+  }
+});
+</script>
+
+
+
  {% include teamslider.html %}
 
 
